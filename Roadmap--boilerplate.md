@@ -1,5 +1,3 @@
-# Unciae boilerplate roadmap
-
 This little wiki represents a mental as well as practical roadmap to use as a boilerplate for new projects.
 It shows a list of useful third-party projects to be integrated to improve reliability/security/testing/stability of the project.
 
