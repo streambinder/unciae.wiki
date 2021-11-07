@@ -1,5 +1,5 @@
 - By context
-  1. [HTTP Frontend](context-frontend)
+  1. [HTTP Frontend](Context/Frontend)
 - By language
-  1. [Go](lang-go)
-  2. [*](lang-wildcard)
+  1. [Go](Language/Go)
+  2. [*](Language/wildcard)
