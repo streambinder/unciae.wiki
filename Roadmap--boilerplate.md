@@ -13,6 +13,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 - [burrowers/garble](https://github.com/burrowers/garble)
 - [praetorian-inc/gokart](https://github.com/praetorian-inc/gokart)
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 
 ### wildcard
 
