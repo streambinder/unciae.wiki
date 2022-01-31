@@ -17,11 +17,11 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 ### Go
 
-- [burrowers/garble](https://github.com/burrowers/garble)
-- [praetorian-inc/gokart](https://github.com/praetorian-inc/gokart) :round_pushpin:
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
-- [labstack/echo](https://github.com/labstack/echo)
+- [burrowers/**garble**](https://github.com/burrowers/garble)
+- [praetorian-inc/**gokart**](https://github.com/praetorian-inc/gokart) :round_pushpin:
+- [goreleaser/**goreleaser**](https://github.com/goreleaser/goreleaser)
+- [labstack/**echo**](https://github.com/labstack/echo)
 
 ### _any_
 
-- [github/super-linter](https://github.com/github/super-linter) :round_pushpin:
+- [github/**super-linter**](https://github.com/github/super-linter) :round_pushpin:
