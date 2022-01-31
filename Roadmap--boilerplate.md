@@ -1,21 +1,27 @@
 This little wiki represents a mental as well as practical roadmap to use as a boilerplate for new projects.
 It shows a list of useful third-party projects to be integrated to improve reliability/security/testing/stability of the project.
 
-## By context
+## Area
 
 ### Frontend
 
-- [csswizardry/ct](https://github.com/csswizardry/ct)
+- [csswizardry/**ct**](https://github.com/csswizardry/ct)
 
-## By language
+### Interviewing
+
+- [jwasham/**coding-interview-university**](https://github.com/jwasham/coding-interview-university)
+
+--- 
+
+## Language
 
 ### Go
 
 - [burrowers/garble](https://github.com/burrowers/garble)
-- [praetorian-inc/gokart](https://github.com/praetorian-inc/gokart)
+- [praetorian-inc/gokart](https://github.com/praetorian-inc/gokart) :round_pushpin:
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
 - [labstack/echo](https://github.com/labstack/echo)
 
-### wildcard
+### _any_
 
-- [github/super-linter](https://github.com/github/super-linter)
+- [github/super-linter](https://github.com/github/super-linter) :round_pushpin:
