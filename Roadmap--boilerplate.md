@@ -18,6 +18,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 ### Go
 
 - [burrowers/**garble**](https://github.com/burrowers/garble)
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) :round_pushpin:
 - [praetorian-inc/**gokart**](https://github.com/praetorian-inc/gokart) :round_pushpin:
 - [goreleaser/**goreleaser**](https://github.com/goreleaser/goreleaser)
 - [labstack/**echo**](https://github.com/labstack/echo)
