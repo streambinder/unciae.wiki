@@ -24,6 +24,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 - [labstack/**echo**](https://github.com/labstack/echo)
 
 ### Shell
+
 - [dylanaraps/**pure-sh-bible**](https://github.com/dylanaraps/pure-sh-bible)
 
 ### _any_
