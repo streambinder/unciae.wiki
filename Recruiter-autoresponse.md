@@ -1,3 +1,5 @@
+### English
+
 Thanks so much for reaching out.
 I'm always interested in hearing about what new and exciting opportunities are out there.
 As an IT professional, I'm sure you can imagine that I get a very high volume of recruiters reaching out on LinkedIn or such.
@@ -16,5 +18,25 @@ In the absence of detailed information regarding the nature of the opportunity i
 Thanks again for reaching out!
  
 I look forward to hearing from you and I wish you a nice day.
+
+Davide.
+
+---
+
+### Italian
+
+Grazie mille per avermi contattato. È sempre interessante vedere quali siano le opportunità che altre realtà possono offrire. Come professionista IT, sono sicuro che puoi immaginare che ricevo diverse richieste di contatto da recruiter, tramite LinkedIn o simili. Ed è indubbiamente un privilegio.
+
+Tuttavia, significa che non ho il tempo di fare una telefonata con tutti coloro che si avvicinano. La maggior parte delle volte, i messaggi riguardano poi posizioni che non corrispondono a quanto in genere cerco.
+
+Mi piacerebbe continuare la conversazione, ma prima di farlo, vorrei capire anzitutto di che livello di anzianità si parla per la posizione di cui è alla ricerca.
+
+Posso chiederle di inviare il nome dell'azienda, una descrizione del lavoro e i dettagli della retribuzione totale per il ruolo per cui mi contatta?
+
+Sebbene apprezzi molto il fatto che recruiter eccezionalmente talentuosi mi contattino, discernere le reali possibilità dallo SPAM sarebbe un lavoro a tempo pieno senza un autorisponditore.
+
+In assenza di informazioni dettagliate sulla natura dell'opportunità in questione, non sarò disponibile per ulteriori discussioni. Grazie ancora per avermi contattato!
+
+Buona giornata.
 
 Davide.
