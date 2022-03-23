@@ -29,5 +29,6 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 ### _any_
 
-- [github/**super-linter**](https://github.com/github/super-linter) :round_pushpin:
+- [github/**super-linter**](https://github.com/github/super-linter)
+- [megalinter/**megalinter**](https://github.com/megalinter/megalinter) :round_pushpin:
 - [ZupIT/**horusec**](https://github.com/ZupIT/horusec) :round_pushpin:
