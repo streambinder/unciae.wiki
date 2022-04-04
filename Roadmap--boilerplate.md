@@ -29,7 +29,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 ### Dockerfile
 
-- [COPY --chmod/--chown](https://blog.vamc19.dev/posts/dockerfile-copy-chmod/)
+- [COPY/ADD **--chmod**](https://blog.vamc19.dev/posts/dockerfile-copy-chmod/)
 
 ### _any_
 
