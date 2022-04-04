@@ -27,6 +27,10 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 - [dylanaraps/**pure-sh-bible**](https://github.com/dylanaraps/pure-sh-bible)
 
+### Dockerfile
+
+- [COPY --chmod/--chown](https://blog.vamc19.dev/posts/dockerfile-copy-chmod/)
+
 ### _any_
 
 - [github/**super-linter**](https://github.com/github/super-linter)
