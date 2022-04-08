@@ -11,6 +11,9 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 - [jwasham/**coding-interview-university**](https://github.com/jwasham/coding-interview-university)
 
+### Compression
+- [Blosc/**c-blosc**](https://github.com/Blosc/c-blosc)
+
 --- 
 
 ## Language
