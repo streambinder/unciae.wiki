@@ -26,10 +26,12 @@ It shows a list of useful third-party projects to be integrated to improve relia
 - [praetorian-inc/**gokart**](https://github.com/praetorian-inc/gokart) :round_pushpin:
 - [goreleaser/**goreleaser**](https://github.com/goreleaser/goreleaser)
 - [gofiber/**fiber**](https://github.com/gofiber/fiber)
+- [mvdan/**gofumpt**](https://github.com/mvdan/gofumpt) :round_pushpin:
 
 ### Shell
 
 - [dylanaraps/**pure-sh-bible**](https://github.com/dylanaraps/pure-sh-bible)
+- [mvdan/**shfmt**](https://github.com/mvdan/sh/blob/master/cmd/shfmt/shfmt.1.scd)
 
 ### Dockerfile
 
