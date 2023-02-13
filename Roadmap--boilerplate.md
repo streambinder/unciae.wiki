@@ -31,7 +31,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 ### Shell
 
 - [dylanaraps/**pure-sh-bible**](https://github.com/dylanaraps/pure-sh-bible)
-- [mvdan/**shfmt**](https://github.com/mvdan/sh/blob/master/cmd/shfmt/shfmt.1.scd)
+- [mvdan/**shfmt**](https://github.com/mvdan/sh/blob/master/cmd/shfmt/shfmt.1.scd) :round_pushpin:
 
 ### Dockerfile
 
