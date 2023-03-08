@@ -41,6 +41,5 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 - [**make**](https://tech.davis-hansson.com/p/make) :round_pushpin:
 - [github/**super-linter**](https://github.com/github/super-linter) :round_pushpin:
-- [megalinter/**megalinter**](https://github.com/megalinter/megalinter)
 - [ZupIT/**horusec**](https://github.com/ZupIT/horusec) :round_pushpin:
 - [trufflesecurity/**trufflehog**](https://github.com/trufflesecurity/trufflehog) :round_pushpin:
