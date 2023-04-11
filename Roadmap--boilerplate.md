@@ -43,3 +43,5 @@ It shows a list of useful third-party projects to be integrated to improve relia
 - [github/**super-linter**](https://github.com/github/super-linter) :round_pushpin:
 - [ZupIT/**horusec**](https://github.com/ZupIT/horusec) :round_pushpin:
 - [trufflesecurity/**trufflehog**](https://github.com/trufflesecurity/trufflehog) :round_pushpin:
+- [codespell-project/**actions-codespell**](https://github.com/codespell-project/actions-codespell) :round_pushpin:
+- [wagoid/**commitlint-github-action**](https://github.com/wagoid/commitlint-github-action) :round_pushpin:
