@@ -5,7 +5,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 ### Frontend
 
-- [**systemfontstack**](https://systemfontstack.com/)
+- [**systemfontstack**](https://systemfontstack.com/) or [**modernfontstacks**](https://modernfontstacks.com)
 - [csswizardry/**ct**](https://github.com/csswizardry/ct)
 
 ### Interviewing
