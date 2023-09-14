@@ -7,6 +7,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 
 - [**systemfontstack**](https://systemfontstack.com/) or [**modernfontstacks**](https://modernfontstacks.com)
 - [csswizardry/**ct**](https://github.com/csswizardry/ct)
+- [hfg-gmuend/**openmoji**](http://openmoji.org)
 
 ### Interviewing
 
