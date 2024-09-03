@@ -41,7 +41,7 @@ It shows a list of useful third-party projects to be integrated to improve relia
 ### _any_
 
 - [**make**](https://tech.davis-hansson.com/p/make) :round_pushpin:
-- [github/**super-linter**](https://github.com/github/super-linter) :round_pushpin:
+- [github/**super-linter**](https://github.com/super-linter/super-linter) :round_pushpin:
 - [ZupIT/**horusec**](https://github.com/ZupIT/horusec) :round_pushpin:
 - [trufflesecurity/**trufflehog**](https://github.com/trufflesecurity/trufflehog) :round_pushpin:
 - [codespell-project/**actions-codespell**](https://github.com/codespell-project/actions-codespell) :round_pushpin:
