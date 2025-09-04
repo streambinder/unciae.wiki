@@ -14,6 +14,8 @@ Can you send along the company name, a job description, total compensation detai
 
 While I very much appreciate the fact that exceptionally talented and engaged recruiters reach out consistently, sorting serious and high quality opportunities from SPAM would be a full time job without an autoresponder.
 
+Here you can find my updated CV: https://davidepucci.it/resume.
+
 In the absence of detailed information regarding the nature of the opportunity in question, I will be unavailable for further discussion.
 Thanks again for reaching out!
  
@@ -34,6 +36,8 @@ Mi piacerebbe continuare la conversazione, ma prima di farlo, vorrei capire anzi
 Posso chiederle di inviare il nome dell'azienda, una descrizione del lavoro, i dettagli della retribuzione totale e se è previsto lavoro da remoto / smart per il ruolo per cui mi contatta?
 
 Sebbene apprezzi molto il fatto che recruiter eccezionalmente talentuosi mi contattino, discernere le reali possibilità dallo SPAM sarebbe un lavoro a tempo pieno senza un autorisponditore.
+
+Di seguito il mio CV aggiornato: https://davidepucci.it/resume.
 
 In assenza di informazioni dettagliate sulla natura dell'opportunità in questione, non sarò disponibile per ulteriori discussioni. Grazie ancora per avermi contattato!
 
