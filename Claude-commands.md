@@ -1,0 +1,62 @@
+# `commit.md`
+
+Ensure proper instrumentation and standards, prior to committing code changes.
+
+# Steps
+
+## Dependencies
+
+Make sure all dependencies are up to date.
+
+## Documentation
+
+Make sure every function, method, and struct is documented with the appropriate doc comments.
+Make them as concise as possible.
+No arguments/return description type of comments are required.
+
+### Language specifics
+
+#### Golang
+
+Follow https://go.dev/doc/comment.
+
+## Instrument
+
+Ensure the entire codebase is instrumented with the appropriate logging statements, making sure the logging platform is consistent across the codebase (no bare print statements)
+For expensive operations, make sure to add logging statements to track the time it takes to complete the operation (e.g. LLM calls in server/llm/llm.go, make sure to log the time it takes to complete the call and with which LLM).
+
+### Language specifics
+
+#### Golang
+
+Preferred library: https://github.com/rs/zerolog.
+
+## Test
+
+Make sure all tests pass and with 100% coverage.
+
+### Language specifics
+
+#### Golang
+
+Preferred framework: https://github.com/stretchr/testify/assert
+Monkeypatching framework: https://github.com/agiledragon/gomonkey/v2
+
+## Lint
+
+Run https://github.com/nektos/act to make sure every check performed by GitHub Actions passes.
+If you're unable to even a single one of the jobs in the GitHub Actions workflow, gently fail without proceeding to the next step.
+
+### Check specifics
+
+#### Super-linter
+
+Check out https://github.com/super-linter/super-linter?tab=readme-ov-file#run-super-linter-outside-github-actions to run it locally, since support for it in act is not yet available.
+
+
+## Commit
+
+Commit coherently with the changes in the codebase (splitting up the commit if necessary per impact area and type of change).
+Make sure the commit message is concise and descriptive.
+Commit message body lines must not be longer than 100 characters.
+Do not ever use emojis in the commit message.
