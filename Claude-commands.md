@@ -40,8 +40,7 @@ Do not alter in any way the non-testing code to simplify unit testing.
 
 ##### Golang
 
-Preferred framework: https://github.com/stretchr/testify/assert.
-Monkey-patching framework: https://github.com/agiledragon/gomonkey/v2 (you might need to run with GOARCH=amd64 when running on Mac ARM64). 
+The only external library to be used is: https://github.com/xhd2015/xgo.
 
 ### Lint
 
