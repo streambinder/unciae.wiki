@@ -33,7 +33,7 @@ Preferred library: https://github.com/rs/zerolog.
 
 ### Test
 
-Make sure all tests pass and with 100% coverage.
+Make sure all tests pass and with at least 90% coverage (leaving out only untestable code e.g. init() functions).
 Do not alter in any way the non-testing code to simplify unit testing.
 Remove redundant tests whose tested codepaths are already covered by other tests.
 
