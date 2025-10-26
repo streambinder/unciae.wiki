@@ -35,12 +35,13 @@ Preferred library: https://github.com/rs/zerolog.
 
 Make sure all tests pass and with 100% coverage.
 Do not alter in any way the non-testing code to simplify unit testing.
+Remove redundant tests whose tested codepaths are already covered by other tests.
 
 #### Language specifics
 
 ##### Golang
 
-The only external library to be used is: https://github.com/xhd2015/xgo.
+The only external library to be used is: https://github.com/bytedance/mockey.
 
 ### Lint
 
