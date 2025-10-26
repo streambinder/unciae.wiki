@@ -39,8 +39,8 @@ Make sure all tests pass and with 100% coverage.
 
 ##### Golang
 
-Preferred framework: https://github.com/stretchr/testify/assert
-Monkeypatching framework: https://github.com/agiledragon/gomonkey/v2
+Preferred framework: https://github.com/stretchr/testify/assert.
+Monkeypatching framework: https://github.com/agiledragon/gomonkey/v2 (you might need to run with GOARCH=amd64 when running on Mac ARM64). 
 
 ### Lint
 
