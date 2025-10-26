@@ -34,13 +34,14 @@ Preferred library: https://github.com/rs/zerolog.
 ### Test
 
 Make sure all tests pass and with 100% coverage.
+Do not alter in any way the non-testing code to simplify unit testing.
 
 #### Language specifics
 
 ##### Golang
 
 Preferred framework: https://github.com/stretchr/testify/assert.
-Monkeypatching framework: https://github.com/agiledragon/gomonkey/v2 (you might need to run with GOARCH=amd64 when running on Mac ARM64). 
+Monkey-patching framework: https://github.com/agiledragon/gomonkey/v2 (you might need to run with GOARCH=amd64 when running on Mac ARM64). 
 
 ### Lint
 
