@@ -22,8 +22,7 @@ Follow https://go.dev/doc/comment.
 
 ### Instrument
 
-Ensure the entire codebase is instrumented with the appropriate logging statements, making sure the logging platform is consistent across the codebase (no bare print statements)
-For expensive operations, make sure to add logging statements to track the time it takes to complete the operation (e.g. LLM calls in server/llm/llm.go, make sure to log the time it takes to complete the call and with which LLM).
+Ensure the changes in the codebase are instrumented with the appropriate logging statements, making sure the logging platform is consistent across the codebase (no bare print statements)
 
 #### Language specifics
 
