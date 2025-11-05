@@ -60,3 +60,11 @@ Make sure the commit message is concise and descriptive.
 Commit title must not be longer than 60 characters.
 Commit message body lines must not be longer than 100 characters.
 Do not ever use emojis in the commit message.
+
+# Commit-only
+
+Commit coherently with the changes in the codebase (splitting up the commit if necessary per impact area and type of change).
+Make sure the commit message is concise and descriptive.
+Commit title must not be longer than 60 characters.
+Commit message body lines must not be longer than 100 characters.
+Do not ever use emojis in the commit message.
